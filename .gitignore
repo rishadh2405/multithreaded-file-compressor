@@ -1,0 +1,13 @@
+# build outputs
+simple_mtz
+mtz_advanced
+*.exe
+*.o
+*.mtz
+# test files
+*.bin
+*.out
+.vscode/
+big.txt
+back.md
+big*.txt
